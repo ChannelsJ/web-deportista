@@ -1,0 +1,28 @@
+{
+  "name": "sharepoint-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for SharePoint access via Microsoft Graph with user OAuth (Device Code Flow)",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "sharepoint-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "auth": "tsx src/auth/login.ts",
+    "auth:logout": "tsx src/auth/logout.ts"
+  },
+  "dependencies": {
+    "@azure/msal-node": "^2.16.2",
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "axios": "^1.7.9",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
