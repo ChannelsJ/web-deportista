@@ -1,0 +1,10 @@
+{
+  "clientId": "YOUR_AZURE_APP_CLIENT_ID",
+  "tenantId": "YOUR_AZURE_TENANT_ID",
+  "scopes": [
+    "Files.Read.All",
+    "Sites.Read.All",
+    "User.Read",
+    "offline_access"
+  ]
+}
